@@ -83,3 +83,4 @@ td.wide { min-width: 9.5rem; }
 
 p.narrow { max-width: 42rem; }
 .tablewrap.short { max-width: 52rem; }
+.tablewrap.mid { max-width: 64rem; }
