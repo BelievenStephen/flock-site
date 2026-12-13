@@ -42,7 +42,7 @@
 <body>
   <nav><a href="/">Flock</a></nav>
   <h1>Flock privacy policy</h1>
-  <p>Last updated: September 18, 2026. This page lives at <a href="https://flock.elevatedlogic.ai/privacy">https://flock.elevatedlogic.ai/privacy</a>.</p>
+  <p>Last updated: December 13, 2026. This page lives at <a href="https://flock.elevatedlogic.ai/privacy/">https://flock.elevatedlogic.ai/privacy/</a>.</p>
   <p>Flock is an iPhone app for counting eggs and keeping track of a backyard flock. It is made by one person, Stephen Geluz, trading as Elevated Logic. This page says what the app does with information, in plain words. If anything here is unclear, write to <a href="mailto:flock@elevatedlogic.ai">flock@elevatedlogic.ai</a>.</p>
   <h2>Your flock stays on your phone</h2>
   <p>Everything you put into Flock lives in a database on your phone: your flocks, your hens, their photos, hatch dates, notes, egg counts and care tasks. Flock has no accounts, no sign-in and no server of its own. It never uploads your records anywhere. If you delete the app, the records go with it.</p>
@@ -50,9 +50,9 @@
   <p>The home-screen widget reads today's count from a small shared store on your phone so it can show the number without opening the app. That store never leaves the phone either.</p>
   <h2>Purchases</h2>
   <p>Flock Premium is sold through Apple's App Store. Apple handles the payment; Flock never sees your card or your Apple Account details.</p>
-  <p>To know whether your phone has an active purchase, Flock uses a service called RevenueCat. When you buy, restore or open the paywall, RevenueCat receives the purchase receipt Apple issues and a random identifier it makes up for your install. It records which product was bought and when, so that premium unlocks on your phone and stays unlocked. That record is not tied to your name, email or anything else about you, and it is not used for advertising or tracking. RevenueCat's own privacy policy is at <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
-  <h2>Six anonymous counts</h2>
-  <p>To know whether the app is working as an app, Flock sends six small signals to a service called TelemetryDeck:</p>
+  <p>To know whether your phone has an active purchase, Flock uses a service called RevenueCat. Flock contacts RevenueCat every time you open the app, whether or not you have bought anything. It does the same when you come back to the app or open the paywall and several minutes have passed since the last check. These contacts check for a purchase, load the Premium options and fetch RevenueCat's settings for Flock. They carry a random identifier RevenueCat makes up for your install, the identifier Apple gives your phone for apps from one developer, your iPhone model and iOS version, your language settings, your App Store country, Flock's version number, and technical details such as the version of RevenueCat's code in the app and when it last checked. RevenueCat is also told whether Flock has permission to track you. Flock never asks to track you, so the answer is never yes. When you buy or restore, when a subscription renews, or when Apple passes the app a purchase you made on another device, RevenueCat also receives the purchase receipt Apple issues. It records which product was bought and when, so that Premium unlocks on your phone and stays unlocked. None of this includes your name, your email or anything you put into Flock, and Flock does not use it for advertising or tracking. RevenueCat's own privacy policy is at <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+  <h2>Seven anonymous counts</h2>
+  <p>To know whether the app is working as an app, Flock sends seven small signals to a service called TelemetryDeck:</p>
   <ul>
     <li>the app was opened</li>
     <li>onboarding was finished</li>
@@ -60,15 +60,16 @@
     <li>the paywall was shown, and which feature led to it</li>
     <li>a free trial was started</li>
     <li>a lifetime purchase was made</li>
+    <li>a first egg was logged</li>
   </ul>
-  <p>Each signal is only the name of the event. It carries no identifier for you or your phone, no account, no flock or hen names, no egg counts, no photos and no location. Every install sends the same fixed label, so the counts cannot be pulled apart into individual people, by me or by anyone else. TelemetryDeck's privacy policy is at <a href="https://telemetrydeck.com/privacy">https://telemetrydeck.com/privacy</a>.</p>
-  <p>Those six signals are the only thing Flock sends anywhere on its own.</p>
+  <p>Each signal carries the name of the event from the list above. Sent with it are Flock's own app id, the same fixed label for every install, and what an iPhone adds to any app's request: Flock's build number, the version of iOS's networking software and your language setting. The first-egg signal is sent once per install and says only that a first egg was logged, never how many. It was added in version 1.0.1, and only installs that first opened Flock on version 1.0.1 or later send it. Each signal carries no identifier for you or your phone, no account, no flock or hen names, no egg counts, no photos and no location. Every install sends the same fixed label, so the counts cannot be pulled apart into individual people, by me or by anyone else. TelemetryDeck's privacy policy is at <a href="https://telemetrydeck.com/privacy">https://telemetrydeck.com/privacy</a>.</p>
+  <p>Those seven signals and the RevenueCat requests described above are the only things Flock sends anywhere on its own. RevenueCat and TelemetryDeck, like any internet service, see the IP address your phone connects from.</p>
   <h2>What Flock does not do</h2>
   <ul>
     <li>No advertising, and no advertising identifiers.</li>
     <li>No tracking across other apps or websites.</li>
     <li>No selling, sharing or renting of anything.</li>
-    <li>No analytics beyond the six counts above.</li>
+    <li>No analytics beyond the seven counts above.</li>
     <li>No reading of your contacts, location, microphone or health data.</li>
   </ul>
   <h2>Permissions Flock may ask for</h2>
@@ -78,6 +79,7 @@
   <p>Flock is not directed at children under 13 and collects nothing about anyone's age.</p>
   <h2>Changes</h2>
   <p>If this policy changes, the date at the top changes with it and the new text is here. A change that meant Flock collected more than it does today would also be announced in the app before it took effect.</p>
+  <p>Corrected December 13, 2026: until this date, this page said RevenueCat was contacted only when you buy, restore or open the paywall, and that each count was only the name of an event. Both were wrong. Flock has contacted RevenueCat each time the app opens since version 1.0.0, and each count has always been sent with the details now listed. Apart from the first-egg count added in version 1.0.1, what Flock sends has not changed. This page now describes it correctly.</p>
   <h2>Contact</h2>
   <p><a href="mailto:flock@elevatedlogic.ai">flock@elevatedlogic.ai</a></p>
 </body>
